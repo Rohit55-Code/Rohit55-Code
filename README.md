@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Rohit Patil 👋
 
-<!--
-**Rohit55-Code/Rohit55-Code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer based in Pune, building production web systems solo — from planning and architecture to deployment and user support. I use Claude as my AI development assistant to execute faster; the product ideas, decisions, testing and responsibility are mine.
 
-Here are some ideas to get you started:
+## What I build
+- **Sales CRM (live, daily use by 10–25 people)** — lead pipeline, role-based access, REST APIs, MySQL
+- **Laravel ERP (in progress)** — business modules built with Laravel, MySQL and JavaScript
+- **Company & property websites** — live sites with enquiry flows and admin panels
+- **Interactive configurator** — clickable villa units, features/add-ons and PDF brochure generation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+PHP · Laravel · MySQL · JavaScript · HTML/CSS · Bootstrap · jQuery/AJAX · REST APIs · Git
+
+## Looking for
+Full-stack web development or AI-application roles (Pune / remote) where one developer can own a product end to end — including AI-assisted development and CRM/ERP automation.
