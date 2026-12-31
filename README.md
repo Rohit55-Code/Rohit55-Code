@@ -9,7 +9,7 @@ Full Stack Developer based in Pune, building production web systems solo — fro
 - **Interactive configurator** — clickable villa units, features/add-ons and PDF brochure generation
 
 ## Stack
-PHP · Laravel · MySQL · JavaScript · HTML/CSS · Bootstrap · jQuery/AJAX · REST APIs · Git
+Core Java · J2EE (Servlets/JSP) · SQL · PHP · Laravel · MySQL · JavaScript · HTML/CSS · Bootstrap · jQuery/AJAX · REST APIs · Git
 
 ## Looking for
-Full-stack web development or AI-application roles (Pune / remote) where one developer can own a product end to end — including AI-assisted development and CRM/ERP automation.
+Java Developer / Web Developer / AI Developer roles (Pune / remote) where one developer can own a product end to end — including AI-assisted development and CRM/ERP automation.
